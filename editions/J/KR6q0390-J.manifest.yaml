@@ -19,7 +19,7 @@ metadata:
     short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0390_000-J.yaml, hash: 'sha256:4157288f35509ca3ad8f4a555b71d66560b57e6e63d565998b55b9a20e84e93c'}
+  - {seq: 0, filename: KR6q0390_000-J.yaml, hash: 'sha256:40a095c58bfcaeb5d61e5035b61559e44aecf6e8a2fd3915af55cf095c25b8b6'}
   - {seq: 1, filename: KR6q0390_001-J.yaml, hash: 'sha256:d70af4d4314dbd4e7de9e4b82a4e90ce41bcb8517b3bbc94dcf9daf654c3294d'}
   - {seq: 2, filename: KR6q0390_002-J.yaml, hash: 'sha256:dc8fc4117b2397ecd81d8c966d62fcf62b5ef99eb2036c4f4a18466e2fc75a29'}
   - {seq: 3, filename: KR6q0390_003-J.yaml, hash: 'sha256:cc7752e5c31a76b0c64eec7fb6ccc9679643b98653d455bcc2f4531b856aead8'}
@@ -33,7 +33,7 @@ assets:
   - {seq: 11, filename: KR6q0390_011-J.yaml, hash: 'sha256:7663bcea8607b84391eebf4507bbad83d6ff0afd47bf2393781df4c88653031a'}
   - {seq: 12, filename: KR6q0390_012-J.yaml, hash: 'sha256:00f78f149bd2ef3c0bf2f7f1ba1fe19004cb1d789ad7a803fd7002697112c2db'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0390_000-J.markers.yaml, hash: 'sha256:13c62d27942cfe9147132a0c12afcee549471db609cf8bbbc9beebf68ebfe2b4'}
+  - {seq: 0, role: markers, filename: assets/KR6q0390_000-J.markers.yaml, hash: 'sha256:a6479875458c9eed79e399173bfd1a6130d79d1e8383e16e355b751d1355d5ed'}
   - {seq: 1, role: markers, filename: assets/KR6q0390_001-J.markers.yaml, hash: 'sha256:7fa9c61a2e0c5de6b8d1ee31a6abc386957fd97b92484707fcca710bdf145ff0'}
   - {seq: 2, role: markers, filename: assets/KR6q0390_002-J.markers.yaml, hash: 'sha256:0af69824cbed243ba2aaaa8744589fbe72586752ccdf9d5c3a883f2578e88d55'}
   - {seq: 3, role: markers, filename: assets/KR6q0390_003-J.markers.yaml, hash: 'sha256:c4889871c46fde5a4669027aaca1849ba0cbb647f97fa57c668b57774bc489c3'}
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0390_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -61,7 +61,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0390_J_000-mulu-2
     span:
-    - front
+    - body
     - 0
     - 0
   label: 黃端伯序
@@ -71,7 +71,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0390_J_000-mulu-3
     span:
-    - front
+    - body
     - 451
     - 451
   label: 蔡聯璧序
@@ -81,7 +81,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0390_J_000-mulu-4
     span:
-    - front
+    - body
     - 884
     - 884
   label: 目錄
@@ -3727,4 +3727,4 @@ table_of_contents:
   label: 思宗
   type: mulu
   level: 1
-hash: sha256:9049d3d97a40496ae4b52e52285a46c0d10d2eb108e0de590653c99fd25003cd
+hash: sha256:0d72e0da63510a1f093f93896913fa835850b3d87c13e1c68dd33d92e5495c2b
